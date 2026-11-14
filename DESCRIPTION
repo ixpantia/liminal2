@@ -36,11 +36,12 @@ Suggests:
     glmnet,
     irr,
     knitr,
+    quarto,
     rmarkdown,
     testthat (>= 3.0.0),
     tidyr,
     withr,
     yaml
 Config/testthat/edition: 3
-Config/Needs/website: pkgdown
+Config/Needs/website: pkgdown, quarto
 Config/roxygen2/version: 8.1.1

@@ -62,3 +62,4 @@ rsconnect/
 
 # rv library
 rv/library/
+**/.quarto/

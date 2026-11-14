@@ -39,4 +39,5 @@ dependencies = [
   "yaml",
   # ragg 1.4.0 avoids libwebp-devel when compiling on openSUSE.
   { name = "ragg", url = "https://cran.r-project.org/src/contrib/Archive/ragg/ragg_1.4.0.tar.gz" },
+    "usethis",
 ]
